@@ -1,114 +1,129 @@
 # StayPlatform AI
 
-### An AI-Powered Operating System for Short-Term Rental Management
+### Intelligent Operations for Short-Term Rentals.
 
-**StayPlatform AI** is an early-stage SaaS product initiative focused on bringing property operations, booking management, revenue visibility, and intelligent decision support into one unified workspace.
+**An AI-powered operating system for property management, booking operations, revenue visibility, and intelligent decision support.**
 
-The goal is to help short-term rental operators move beyond disconnected management tools towards a more connected, data-informed way of managing their properties.
+StayPlatform AI is an early-stage SaaS product initiative designed to bring short-term rental operations into one connected workspace.
 
-> **Product status:** Early-stage development. The application has a functioning full-stack foundation. Advanced intelligence, automation, and commercial capabilities are still evolving.
+The platform aims to simplify property management, organize booking information, provide revenue visibility, and introduce an evolving intelligence layer to support better operational decisions.
 
----
+<p align="center">
 
-## Product Overview
+  **ONE PLATFORM. CONNECTED OPERATIONS. SMARTER DECISIONS.**
 
-Short-term rental operators often rely on separate tools and manual processes to manage property information, bookings, guest records, revenue, and pricing decisions.
-
-StayPlatform aims to bring these workflows together in one platform, with an evolving intelligence layer designed to support better operational and business decisions.
-
-### The Core Idea
-
-**One workspace. Connected property data. Smarter operational decisions.**
+</p>
 
 ---
 
-## Key Product Capabilities
+## Product Preview
 
-### 1. Property Management
+The StayPlatform dashboard brings important property and business information into a centralized workspace.
 
-- Centralized property records
-- Property details and configuration
+![StayPlatform AI Dashboard](./screenshots/dashboard.png)
+
+---
+
+## The Opportunity
+
+Short-term rental operators often manage their businesses through disconnected tools, spreadsheets, booking platforms, and manual workflows.
+
+This creates fragmented information and makes it harder to maintain a clear view of property performance and operations.
+
+**StayPlatform aims to bring these workflows together.**
+
+| Operational challenge | StayPlatform direction |
+|---|---|
+| Disconnected property records | Centralized property management |
+| Scattered booking information | Unified booking workspace |
+| Limited revenue visibility | Revenue and analytics dashboard |
+| Manual operational decisions | AI-assisted decision support |
+| Fragmented property insights | Connected property intelligence |
+
+---
+
+## Platform Capabilities
+
+### 01 — Property Management
+
+A centralized workspace for organizing short-term rental properties.
+
+- Property records and configuration
+- Property information management
 - Subscription-based property limits
 - Property performance views
 
-### 2. Booking Management
+### 02 — Booking Management
+
+A unified environment for managing booking information.
 
 - Booking records and status tracking
 - Guest and property associations
 - Booking value calculations
 - Upcoming booking visibility
 
-### 3. Revenue & Analytics
+### 03 — Revenue & Analytics
+
+A centralized view of important business and property information.
 
 - Revenue overview
 - Booking-value summaries
 - Property performance insights
 - Analytics dashboard
 
-### 4. AI-Assisted Intelligence
+### 04 — AI-Assisted Intelligence
+
+An evolving intelligence layer intended to support operational decisions.
 
 - Rule-based AI assistant
 - AI decision and recommendation endpoints
 - Property intelligence capabilities
 - Feature-gated advanced intelligence
 
-### 5. Digital Twin & Scenario Simulation
+### 05 — Digital Twin & Scenario Simulation
 
-The product includes Digital Twin and What-If Simulator components intended to explore property performance under different operating scenarios.
+A developing concept for exploring property performance under different operating scenarios.
 
-Advanced capabilities remain under development and should not be interpreted as validated forecasting or optimization services.
+The intended direction includes property-level digital representations and What-If simulation capabilities.
 
-### 6. Subscription Architecture
+Advanced forecasting and optimization are still under development and are not yet validated commercial services.
+
+### 06 — Subscription Architecture
+
+A foundation for managing different product access levels.
 
 - Starter, Growth, and AI Pro plan definitions
 - Feature-based access control
 - Server-side property limits
 - Subscription status handling
 
-Paid-plan checkout, payment processing, and automated subscription activation are not yet implemented.
-
----
-
-## Product Screenshots
-
-The current dashboard interface is shown below.
-
-\<p align="center">   \<img src="./screenshots/dashboard.png" alt="StayPlatform AI Dashboard" width="100%"> \</p>
-
-| Product area    | Description                         |
-| --------------- | ----------------------------------- |
-| Dashboard       | Property and workspace overview     |
-| Properties      | Property information and management |
-| Bookings        | Booking and guest records           |
-| Revenue         | Revenue and performance visibility  |
-| AI Intelligence | Decision-support capabilities       |
-| Pricing         | Subscription plan presentation      |
-
-See the `screenshots/` directory for available product visuals.
+**Commercial payment integration is not yet implemented.** Paid-plan checkout, payment processing, and automated subscription activation remain future development work.
 
 ---
 
 ## Technology Stack
 
-| Layer                | Technology    |
-| -------------------- | ------------- |
-| Frontend framework   | Next.js 16    |
-| UI library           | React 19      |
-| Programming language | TypeScript    |
-| Styling              | Tailwind CSS  |
-| Database             | MongoDB       |
-| Data modeling        | Mongoose      |
-| Authentication       | JWT with jose |
-| Password security    | bcryptjs      |
-| Charts               | Recharts      |
-| Icons                | Lucide React  |
-| Deployment target    | Vercel        |
+StayPlatform is built using a modern full-stack JavaScript and TypeScript architecture.
+
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js 16 |
+| UI Framework | React 19 |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Database | MongoDB |
+| Data Modeling | Mongoose |
+| Authentication | JWT with jose |
+| Password Security | bcryptjs |
+| Data Visualization | Recharts |
+| Icons | Lucide React |
+| Deployment Target | Vercel |
 
 ---
 
 ## System Architecture
 
-StayPlatform follows a modular full-stack architecture.
+StayPlatform follows a modular architecture designed to separate the user interface, application logic, data management, and intelligence capabilities.
 
 ```mermaid
 flowchart TD
@@ -117,46 +132,54 @@ flowchart TD
     C --> D[("MongoDB<br/>Mongoose")]
     B --> E["Intelligence Layer<br/>Recommendations and Decision Support"]
     E --> D
+
+    style A fill:#172554,color:#fff,stroke:#3b82f6
+    style B fill:#1e293b,color:#fff,stroke:#64748b
+    style C fill:#1e293b,color:#fff,stroke:#64748b
+    style D fill:#14532d,color:#fff,stroke:#22c55e
+    style E fill:#312e81,color:#fff,stroke:#818cf8
 ```
 
-### Architecture Layers
+### Architecture Components
 
-1. **Presentation layer** — Next.js pages and reusable React components.
-2. **Application layer** — API routes for authentication, properties, bookings, analytics, and intelligence.
-3. **Business logic layer** — subscription entitlements, property limits, and application rules.
-4. **Data layer** — MongoDB with Mongoose models.
-5. **Intelligence layer** — recommendation, decision-support, Digital Twin, and simulation capabilities.
+| Component | Responsibility |
+|---|---|
+| Presentation Layer | Next.js pages and reusable React components |
+| Application Layer | API routes and application workflows |
+| Business Logic | Subscription entitlements, property limits, and application rules |
+| Data Layer | MongoDB database and Mongoose models |
+| Intelligence Layer | Decision-support and evolving property intelligence capabilities |
 
 ---
 
-## Development Status
+## Development Progress
 
 StayPlatform is an actively developed early-stage product.
 
-| Capability                     | Current status            |
-| ------------------------------ | ------------------------- |
-| Authentication                 | Implemented               |
-| Property management            | Implemented               |
-| Booking management             | Implemented               |
-| Dashboard                      | Implemented               |
-| Revenue and analytics views    | Implemented               |
-| Subscription entitlements      | Implemented               |
-| AI assistant                   | Rule-based implementation |
-| Advanced AI intelligence       | In development            |
-| Digital Twin                   | In development            |
-| What-If Simulator              | In development            |
-| Payment gateway integration    | Not implemented           |
-| Automated paid-plan activation | Not implemented           |
+| Capability | Development status |
+|---|---|
+| Authentication | Implemented |
+| Property Management | Implemented |
+| Booking Management | Implemented |
+| Dashboard | Implemented |
+| Revenue & Analytics Views | Implemented |
+| Subscription Entitlements | Implemented |
+| AI Assistant | Rule-based implementation |
+| Advanced AI Intelligence | In Development |
+| Digital Twin | In Development |
+| What-If Simulator | In Development |
+| Payment Gateway | Not Implemented |
+| Automated Paid-Plan Activation | Not Implemented |
 
-Feature availability and maturity may vary. A component's presence in the application does not necessarily mean that all its advanced capabilities are production-ready.
+> **Development transparency:** The presence of a feature or interface does not mean all its advanced capabilities are complete or production-ready.
 
 ---
 
 ## Product Roadmap
 
-The following are development goals, not promises of currently available functionality.
+The roadmap describes the intended direction of development.
 
-### Phase 1 — Core Platform
+### Phase 01 — Core Platform
 
 - Property management foundation
 - Booking management
@@ -164,53 +187,32 @@ The following are development goals, not promises of currently available functio
 - Revenue dashboard
 - Authentication and access control
 
-### Phase 2 — Property Intelligence
+### Phase 02 — Property Intelligence
 
 - Expanded property insights
 - Improved decision-support workflows
 - More comprehensive performance analytics
-- Better data-driven recommendations
+- Data-driven recommendations
 
-### Phase 3 — Pricing & Simulation
+### Phase 03 — Pricing & Simulation
 
 - Pricing optimization research and development
 - Scenario simulation improvements
 - Demand intelligence
-- Forecasting capabilities supported by reliable data
+- Forecasting supported by reliable data
 
-### Phase 4 — Automation
+### Phase 04 — Intelligent Automation
 
 - AI-assisted operational workflows
-- More advanced automation capabilities
+- Expanded automation capabilities
 - Improved operator experience
 
-### Phase 5 — Commercial Infrastructure
+### Phase 05 — Commercial Infrastructure
 
 - Secure payment integration
 - Subscription checkout
 - Payment verification
 - Automated subscription activation
-
----
-
-## Project Structure
-
-This public repository is organized as a product showcase:
-
-```text
-StayPlatform-Showcase/
-│
-├── README.md
-│
-├── screenshots/
-│   └── dashboard.png
-│
-└── docs/
-    ├── ARCHITECTURE.md
-    └── ROADMAP.md
-```
-
-The application source code is maintained separately and is not included in this showcase repository.
 
 ---
 
@@ -220,42 +222,6 @@ The long-term vision is to evolve StayPlatform beyond conventional property-mana
 
 The broader direction includes:
 
-- Unified property operations
-- Data-driven pricing decisions
-- Improved demand intelligence
-- AI-assisted business decisions
-- Operational workflow automation
-- Portfolio-level performance insights
-
-The ambition is to make property operations more connected, measurable, and intelligent.
-
----
-
-## Commercial Opportunities
-
-StayPlatform AI is open to discussions with:
-
-- Short-term rental operators interested in pilot usage
-- Potential technology and business partners
-- Companies interested in licensing or collaboration
-- Parties interested in acquiring or taking over the project
-
-For business inquiries, please reach out through GitHub.
-
----
-
-## Important Disclaimer
-
-StayPlatform AI is an independent product initiative in active development.
-
-This showcase documents the product direction, architecture, and development progress. It is not a representation of a fully deployed, production-validated commercial service.
-
-Some capabilities are experimental, incomplete, or planned for future releases. No claims of guaranteed revenue improvements or forecasting accuracy are made.
-
-The public showcase does not contain the private application source code, credentials, or production configuration.
-
----
-
-**StayPlatform AI**
-
-*Building a more intelligent operating system for short-term rentals.*
+- **Unified Operations:** Connecting property, booking, and guest workflows.
+- **Property Intelligence:** Turning operational data into useful insights.
+- **Pricing Intelligence:** Exploring data-driven
