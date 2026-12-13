@@ -73,16 +73,16 @@ Paid-plan checkout, payment processing, and automated subscription activation ar
 
 The current dashboard interface is shown below.
 
-![StayPlatform AI Dashboard](screenshots/dashboard.png)
+\<p align="center">   \<img src="./screenshots/dashboard.png" alt="StayPlatform AI Dashboard" width="100%"> \</p>
 
-| Product area | Description |
-|---|---|
-| Dashboard | Property and workspace overview |
-| Properties | Property information and management |
-| Bookings | Booking and guest records |
-| Revenue | Revenue and performance visibility |
-| AI Intelligence | Decision-support capabilities |
-| Pricing | Subscription plan presentation |
+| Product area    | Description                         |
+| --------------- | ----------------------------------- |
+| Dashboard       | Property and workspace overview     |
+| Properties      | Property information and management |
+| Bookings        | Booking and guest records           |
+| Revenue         | Revenue and performance visibility  |
+| AI Intelligence | Decision-support capabilities       |
+| Pricing         | Subscription plan presentation      |
 
 See the `screenshots/` directory for available product visuals.
 
@@ -90,19 +90,19 @@ See the `screenshots/` directory for available product visuals.
 
 ## Technology Stack
 
-| Layer | Technology |
-|---|---|
-| Frontend framework | Next.js 16 |
-| UI library | React 19 |
-| Programming language | TypeScript |
-| Styling | Tailwind CSS |
-| Database | MongoDB |
-| Data modeling | Mongoose |
-| Authentication | JWT with jose |
-| Password security | bcryptjs |
-| Charts | Recharts |
-| Icons | Lucide React |
-| Deployment target | Vercel |
+| Layer                | Technology    |
+| -------------------- | ------------- |
+| Frontend framework   | Next.js 16    |
+| UI library           | React 19      |
+| Programming language | TypeScript    |
+| Styling              | Tailwind CSS  |
+| Database             | MongoDB       |
+| Data modeling        | Mongoose      |
+| Authentication       | JWT with jose |
+| Password security    | bcryptjs      |
+| Charts               | Recharts      |
+| Icons                | Lucide React  |
+| Deployment target    | Vercel        |
 
 ---
 
@@ -133,20 +133,20 @@ flowchart TD
 
 StayPlatform is an actively developed early-stage product.
 
-| Capability | Current status |
-|---|---|
-| Authentication | Implemented |
-| Property management | Implemented |
-| Booking management | Implemented |
-| Dashboard | Implemented |
-| Revenue and analytics views | Implemented |
-| Subscription entitlements | Implemented |
-| AI assistant | Rule-based implementation |
-| Advanced AI intelligence | In development |
-| Digital Twin | In development |
-| What-If Simulator | In development |
-| Payment gateway integration | Not implemented |
-| Automated paid-plan activation | Not implemented |
+| Capability                     | Current status            |
+| ------------------------------ | ------------------------- |
+| Authentication                 | Implemented               |
+| Property management            | Implemented               |
+| Booking management             | Implemented               |
+| Dashboard                      | Implemented               |
+| Revenue and analytics views    | Implemented               |
+| Subscription entitlements      | Implemented               |
+| AI assistant                   | Rule-based implementation |
+| Advanced AI intelligence       | In development            |
+| Digital Twin                   | In development            |
+| What-If Simulator              | In development            |
+| Payment gateway integration    | Not implemented           |
+| Automated paid-plan activation | Not implemented           |
 
 Feature availability and maturity may vary. A component's presence in the application does not necessarily mean that all its advanced capabilities are production-ready.
 
